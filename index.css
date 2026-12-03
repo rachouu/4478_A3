@@ -1,0 +1,146 @@
+body { 
+    font-family: "Arial", "Helvetica", sans-serif;
+    font-size: 12pt;
+    background-color: #faf9f6;
+    color: #28282b;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #28282b;
+    background-color: #faf9f6;
+    text-align: left;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 30px;
+    padding-right: 0;
+    margin: 0;
+    width: 100%;
+}
+
+h2 {
+    color: #191970;
+    background-color: #ffe5b4;
+    text-align: left;
+    padding: 10px 30px;
+}
+
+p {
+    color: #28282b;
+    background-color: #faf9f6;
+    text-align: left;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #6082b6;
+}
+
+/*make the list appear in straight line*/
+ul li {
+    float: left;
+}
+
+ul li a {
+    display: block;
+    color: #faf9f6;
+    text-align: left;
+    padding: 14px 14px;
+}
+
+.banner-colour {
+    background-color: #93d8ff;
+}
+
+.banner {
+    position: relative;
+    left: 34%; /*centre banner*/
+    width: 300px;
+    height: auto;
+}
+
+.text-position {
+    position: relative;
+}
+
+.fixed-image {
+    float: right;
+    top: 0;
+    width: 300px;
+    margin-right: 0;
+    margin-left: 20px;
+}
+
+.cat-banner-background {
+    background-color: white;
+}
+
+.cat-banner {
+    position: relative;
+    left: 38%;
+    width: 200px;
+    height: auto;
+}
+
+.coat-of-arms-banner {
+    background-color: #20205E;
+}
+
+.coat-of-arms {
+    position: relative;
+    left: 34%;
+    width: 300px;
+    height: auto;
+}
+
+.external-link {
+    color: #191970; 
+    font-weight: bold;
+}
+
+.contact-form {
+    align-items: center;
+    background-color: #ffe5b4;
+    border: 1px solid #F4BB44;
+    padding: 20px;
+}
+
+.contact-centre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.contact-inputs {
+    width: 500px;
+    height: 50px;
+    border: 1px solid #F4BB44;
+    outline: none;
+    padding-left: 25px;
+    font-weight: 500;
+    color: #28282b;
+}
+
+.contact-centre textarea {
+    height: 140px;
+    padding-top: 15px;
+}
+
+.contact-centre button {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: #F4BB44;
+    color: #191970;
+    gap: 10px;
+    border: none;
+}
